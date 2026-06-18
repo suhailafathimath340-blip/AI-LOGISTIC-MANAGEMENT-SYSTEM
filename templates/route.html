@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Route Optimization</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <h2>AI Logistics</h2>
+</nav>
+
+<div class="hero">
+
+    <h1>Route Optimization</h1>
+
+    <p>Find the Best Delivery Route</p>
+
+    <input type="text" id="source"
+    placeholder="Enter Source">
+
+    <br><br>
+
+    <input type="text" id="destination"
+    placeholder="Enter Destination">
+
+    <br><br>
+
+    <button onclick="findRoute()">
+        Find Route
+    </button>
+
+    <div id="routeResult"></div>
+
+</div>
+
+<script>
+
+function findRoute(){
+
+    let source =
+    document.getElementById("source").value;
+
+    let destination =
+    document.getElementById("destination").value;
+
+    document.getElementById("routeResult").innerHTML =
+
+    "<h3>Route Details</h3>" +
+
+    "<p><b>Source:</b> " + source + "</p>" +
+
+    "<p><b>Destination:</b> " + destination + "</p>" +
+
+    "<p><b>Distance:</b> 80 KM</p>" +
+
+    "<p><b>Travel Time:</b> 2 Hours</p>" +
+
+    "<p><b>Best Route:</b> NH544</p>";
+}
+
+</script>
+<footer>
+    <p>© 2026 AI Logistics Management System</p>
+</footer>
+</body>
+</html>

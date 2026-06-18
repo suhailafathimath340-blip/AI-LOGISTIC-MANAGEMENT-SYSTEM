@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Delivery Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <h2>AI Logistics</h2>
+</nav>
+
+<div class="hero">
+
+    <h1>AI Delivery Prediction</h1>
+
+    <p>Enter Distance to Predict Delivery Time</p>
+
+    <input type="number" id="distance"
+    placeholder="Enter Distance (KM)">
+
+    <button onclick="predictDelivery()">
+        Predict
+    </button>
+
+    <div id="prediction"></div>
+
+</div>
+
+<script>
+
+function predictDelivery(){
+
+    let distance =
+    document.getElementById("distance").value;
+
+    let days =
+    Math.ceil(distance / 100);
+
+    document.getElementById("prediction").innerHTML =
+
+    "<h3>Prediction Result</h3>" +
+
+    "<p>Distance: " + distance + " KM</p>" +
+
+    "<p>Estimated Delivery: " + days + " Day(s)</p>";
+
+}
+
+</script>
+<footer>
+    <p>© 2026 AI Logistics Management System</p>
+</footer>
+</body>
+</html>

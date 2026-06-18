@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Logistics Management System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <h2>AI Logistics</h2>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Tracking</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+
+        <h1>Smart Logistics Powered by AI</h1>
+
+        <p>
+            Track shipments, predict delivery times,
+            and optimize logistics operations.
+        </p>
+
+        <input type="text" id="trackingInput"
+        placeholder="Enter Tracking ID">
+
+        <button onclick="trackShipment()">
+            Track Shipment
+        </button>
+
+        <div id="result"></div>
+
+    </section>
+
+    <section class="services">
+
+        <div class="card">
+            <h3>Shipment Tracking</h3>
+            <p>Track parcels in real time.</p>
+        </div>
+
+        <div class="card">
+            <h3>AI Prediction</h3>
+            <p>Predict delivery times using AI.</p>
+        </div>
+
+        <div class="card">
+            <h3>Route Optimization</h3>
+            <p>Find the fastest delivery routes.</p>
+        </div>
+
+    </section>
+
+<script>
+
+function trackShipment(){
+
+    let trackingId =
+    document.getElementById("trackingInput").value;
+
+    if(trackingId==""){
+        alert("Please enter Tracking ID");
+        return;
+    }
+
+    document.getElementById("result").innerHTML =
+
+    "<h3>Shipment Details</h3>" +
+
+    "<p><b>Tracking ID:</b> "
+    + trackingId + "</p>" +
+
+    "<p><b>Status:</b> In Transit</p>" +
+
+    "<p><b>Current Location:</b> Kochi</p>" +
+
+    "<p><b>Expected Delivery:</b> Tomorrow</p>" +
+
+    "<h3>Delivery Progress</h3>" +
+
+    "<p>✅ Order Placed</p>" +
+
+    "<p>✅ Packed</p>" +
+
+    "<p>✅ Shipped</p>" +
+
+    "<p>✅ In Transit</p>" +
+
+    "<p>⭕ Delivered</p>";
+}
+
+</script>
+<footer>
+    <p>© 2026 AI Logistics Management System</p>
+</footer>
+
+</body>
+</html>
+
